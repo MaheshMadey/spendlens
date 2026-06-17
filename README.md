@@ -2,11 +2,18 @@
 
 A personal finance tracker for Indian UPI and bank statements. Upload Google Pay, HDFC, or any other bank PDF/CSV statement and SpendLens automatically parses, categorizes, and visualizes your spending.
 
-![Dashboard](docs/screenshot-placeholder.png)
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshot-login.svg" alt="Login" width="320"/>
+  &nbsp;&nbsp;
+  <img src="docs/screenshot-dashboard.svg" alt="Dashboard" width="580"/>
+</p>
 
 ## Features
 
 - **Google OAuth2 login** — sign in with your Google account
+- **Guest demo** — try all features instantly with pre-loaded sample transactions, no account needed
 - **Statement import** — upload Google Pay PDFs or CSV bank statements; async import with real-time progress
 - **AI categorization** — merchants are auto-classified using Gemini AI (Food & Dining, Transport, Shopping, etc.)
 - **Smart rules** — re-categorize any transaction and a rule is saved to override future imports for that merchant

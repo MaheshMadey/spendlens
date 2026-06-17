@@ -1,0 +1,144 @@
+<svg width="960" height="580" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, -apple-system, sans-serif">
+  <rect width="960" height="580" fill="#0b0b14" rx="12"/>
+
+  <!-- ── sidebar ─────────────────────────────────────────────────── -->
+  <rect width="200" height="580" fill="#0f0f1e" rx="12"/>
+  <rect x="188" y="0" width="12" height="580" fill="#0f0f1e"/>
+
+  <!-- sidebar logo -->
+  <rect x="16" y="20" width="36" height="36" rx="10" fill="#7c5cfc1a" stroke="#7c5cfc44" stroke-width="1"/>
+  <text x="34" y="43" text-anchor="middle" font-size="16" fill="#ebebf5">◎</text>
+  <text x="62" y="42" font-size="15" font-weight="600" fill="#ebebf5">SpendLens</text>
+
+  <!-- nav items -->
+  <rect x="10" y="80" width="180" height="36" rx="8" fill="#7c5cfc22"/>
+  <text x="18" y="103" font-size="13" fill="#a78bfa">⬡</text>
+  <text x="36" y="103" font-size="13" font-weight="500" fill="#c4b5fd">Dashboard</text>
+
+  <text x="18" y="142" font-size="13" fill="#ebebf544">↑</text>
+  <text x="36" y="142" font-size="13" fill="#ebebf566">Statements</text>
+
+  <text x="18" y="178" font-size="13" fill="#ebebf544">≡</text>
+  <text x="36" y="178" font-size="13" fill="#ebebf566">Transactions</text>
+
+  <text x="18" y="214" font-size="13" fill="#ebebf544">◷</text>
+  <text x="36" y="214" font-size="13" fill="#ebebf566">Budgets</text>
+
+  <text x="18" y="250" font-size="13" fill="#ebebf544">↻</text>
+  <text x="36" y="250" font-size="13" fill="#ebebf566">Subscriptions</text>
+
+  <text x="18" y="286" font-size="13" fill="#ebebf544">↗</text>
+  <text x="36" y="286" font-size="13" fill="#ebebf566">Trends</text>
+
+  <text x="18" y="322" font-size="13" fill="#ebebf544">⚙</text>
+  <text x="36" y="322" font-size="13" fill="#ebebf566">Settings</text>
+
+  <!-- ── main content ────────────────────────────────────────────── -->
+  <!-- header -->
+  <text x="224" y="44" font-size="20" font-weight="600" fill="#ebebf5">Dashboard</text>
+  <text x="224" y="64" font-size="12" fill="#ebebf544">June 2026</text>
+
+  <!-- stat cards row -->
+  <!-- Total Spent -->
+  <rect x="224" y="84" width="220" height="88" rx="12" fill="#111128" stroke="#ebebf50e" stroke-width="1"/>
+  <text x="242" y="113" font-size="11" fill="#ebebf544">Total Spent</text>
+  <text x="242" y="145" font-size="24" font-weight="700" fill="#ebebf5">₹28,450</text>
+  <text x="242" y="164" font-size="10" fill="#a78bfa">▲ 8% vs last month</text>
+
+  <!-- Top Category -->
+  <rect x="460" y="84" width="220" height="88" rx="12" fill="#111128" stroke="#ebebf50e" stroke-width="1"/>
+  <text x="478" y="113" font-size="11" fill="#ebebf544">Top Category</text>
+  <text x="478" y="140" font-size="18" font-weight="700" fill="#ebebf5">Food &amp; Dining</text>
+  <text x="478" y="160" font-size="12" fill="#ebebf566">₹6,540 · 23%</text>
+
+  <!-- Active Budgets -->
+  <rect x="696" y="84" width="220" height="88" rx="12" fill="#111128" stroke="#ebebf50e" stroke-width="1"/>
+  <text x="714" y="113" font-size="11" fill="#ebebf544">Active Budgets</text>
+  <text x="714" y="145" font-size="24" font-weight="700" fill="#ebebf5">3</text>
+  <text x="714" y="164" font-size="10" fill="#34d399">● 2 On Track · 1 At Risk</text>
+
+  <!-- ── pie chart section ───────────────────────────────────────── -->
+  <rect x="224" y="192" width="330" height="360" rx="12" fill="#111128" stroke="#ebebf50e" stroke-width="1"/>
+  <text x="244" y="218" font-size="14" font-weight="600" fill="#ebebf5">Spending Breakdown</text>
+
+  <!-- pie chart (simplified as arc segments) -->
+  <!-- Food 23% -->
+  <path d="M389,340 L389,240 A100,100 0 0,1 478,305 Z" fill="#7c5cfc"/>
+  <!-- Shopping 22% -->
+  <path d="M389,340 L478,305 A100,100 0 0,1 462,438 Z" fill="#a78bfa"/>
+  <!-- Bills 20% -->
+  <path d="M389,340 L462,438 A100,100 0 0,1 316,430 Z" fill="#06b6d4"/>
+  <!-- Entertainment 12% -->
+  <path d="M389,340 L316,430 A100,100 0 0,1 291,270 Z" fill="#f59e0b"/>
+  <!-- Health 8% -->
+  <path d="M389,340 L291,270 A100,100 0 0,1 340,248 Z" fill="#34d399"/>
+  <!-- Other 15% -->
+  <path d="M389,340 L340,248 A100,100 0 0,1 389,240 Z" fill="#f87171"/>
+
+  <!-- center hole -->
+  <circle cx="389" cy="340" r="52" fill="#111128"/>
+  <text x="389" y="334" text-anchor="middle" font-size="10" fill="#ebebf566">Total</text>
+  <text x="389" y="352" text-anchor="middle" font-size="16" font-weight="700" fill="#ebebf5">₹28,450</text>
+
+  <!-- legend -->
+  <rect x="244" y="460" width="10" height="10" rx="2" fill="#7c5cfc"/>
+  <text x="260" y="470" font-size="11" fill="#ebebf5">Food &amp; Dining</text>
+  <text x="380" y="470" font-size="11" fill="#ebebf566">₹6,540</text>
+
+  <rect x="244" y="482" width="10" height="10" rx="2" fill="#a78bfa"/>
+  <text x="260" y="492" font-size="11" fill="#ebebf5">Shopping</text>
+  <text x="380" y="492" font-size="11" fill="#ebebf566">₹6,248</text>
+
+  <rect x="244" y="504" width="10" height="10" rx="2" fill="#06b6d4"/>
+  <text x="260" y="514" font-size="11" fill="#ebebf5">Bills &amp; Utilities</text>
+  <text x="380" y="514" font-size="11" fill="#ebebf566">₹5,697</text>
+
+  <!-- ── category list ───────────────────────────────────────────── -->
+  <rect x="570" y="192" width="346" height="360" rx="12" fill="#111128" stroke="#ebebf50e" stroke-width="1"/>
+  <text x="590" y="218" font-size="14" font-weight="600" fill="#ebebf5">Categories</text>
+
+  <!-- row 1 -->
+  <text x="590" y="250" font-size="12" fill="#ebebf5">Food &amp; Dining</text>
+  <rect x="590" y="256" width="220" height="4" rx="2" fill="#ebebf50f"/>
+  <rect x="590" y="256" width="110" height="4" rx="2" fill="#7c5cfc"/>
+  <text x="836" y="252" text-anchor="end" font-size="12" fill="#ebebf5">₹6,540</text>
+
+  <!-- row 2 -->
+  <text x="590" y="290" font-size="12" fill="#ebebf5">Shopping</text>
+  <rect x="590" y="296" width="220" height="4" rx="2" fill="#ebebf50f"/>
+  <rect x="590" y="296" width="104" height="4" rx="2" fill="#a78bfa"/>
+  <text x="836" y="292" text-anchor="end" font-size="12" fill="#ebebf5">₹6,248</text>
+
+  <!-- row 3 -->
+  <text x="590" y="330" font-size="12" fill="#ebebf5">Bills &amp; Utilities</text>
+  <rect x="590" y="336" width="220" height="4" rx="2" fill="#ebebf50f"/>
+  <rect x="590" y="336" width="88" height="4" rx="2" fill="#06b6d4"/>
+  <text x="836" y="332" text-anchor="end" font-size="12" fill="#ebebf5">₹5,697</text>
+
+  <!-- row 4 -->
+  <text x="590" y="370" font-size="12" fill="#ebebf5">Entertainment</text>
+  <rect x="590" y="376" width="220" height="4" rx="2" fill="#ebebf50f"/>
+  <rect x="590" y="376" width="53" height="4" rx="2" fill="#f59e0b"/>
+  <text x="836" y="372" text-anchor="end" font-size="12" fill="#ebebf5">₹3,416</text>
+
+  <!-- row 5 -->
+  <text x="590" y="410" font-size="12" fill="#ebebf5">Health &amp; Wellness</text>
+  <rect x="590" y="416" width="220" height="4" rx="2" fill="#ebebf50f"/>
+  <rect x="590" y="416" width="35" height="4" rx="2" fill="#34d399"/>
+  <text x="836" y="412" text-anchor="end" font-size="12" fill="#ebebf5">₹2,000</text>
+
+  <!-- row 6 -->
+  <text x="590" y="450" font-size="12" fill="#ebebf5">Transport</text>
+  <rect x="590" y="456" width="220" height="4" rx="2" fill="#ebebf50f"/>
+  <rect x="590" y="456" width="20" height="4" rx="2" fill="#f87171"/>
+  <text x="836" y="452" text-anchor="end" font-size="12" fill="#ebebf5">₹930</text>
+
+  <!-- row 7 -->
+  <text x="590" y="490" font-size="12" fill="#ebebf5">Travel</text>
+  <rect x="590" y="496" width="220" height="4" rx="2" fill="#ebebf50f"/>
+  <rect x="590" y="496" width="11" height="4" rx="2" fill="#fb923c"/>
+  <text x="836" y="492" text-anchor="end" font-size="12" fill="#ebebf5">₹1,250</text>
+
+  <!-- bottom accent -->
+  <rect x="0" y="576" width="960" height="4" rx="2" fill="#7c5cfc" opacity="0.3"/>
+</svg>

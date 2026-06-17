@@ -1,4 +1,22 @@
+import { useState } from 'react'
+import api from '../../../lib/axios'
+
 export default function LoginPage() {
+  const [guestLoading, setGuestLoading] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+
+  const handleGuestLogin = async () => {
+    setGuestLoading(true)
+    setError(null)
+    try {
+      await api.post('/api/v1/auth/guest')
+      window.location.href = '/dashboard'
+    } catch {
+      setError('Guest login unavailable. Please try again.')
+      setGuestLoading(false)
+    }
+  }
+
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-[#0b0b14] px-4 relative overflow-hidden">
       {/* ambient glow */}
@@ -21,15 +39,32 @@ export default function LoginPage() {
         </div>
 
         {/* CTA */}
-        <button
-          onClick={() => {
-            window.location.href = '/oauth2/authorization/google'
-          }}
-          className="w-full py-3 px-6 rounded-xl font-medium text-white text-sm bg-[#7c5cfc] hover:bg-[#8b6dfd] active:bg-[#6b4bfb] transition-all duration-150 shadow-[0_0_32px_rgba(124,92,252,0.28)] hover:shadow-[0_0_42px_rgba(124,92,252,0.38)]"
-          aria-label="Continue with Google"
-        >
-          Continue with Google
-        </button>
+        <div className="flex flex-col gap-3 w-full">
+          <button
+            onClick={() => { window.location.href = '/oauth2/authorization/google' }}
+            className="w-full py-3 px-6 rounded-xl font-medium text-white text-sm bg-[#7c5cfc] hover:bg-[#8b6dfd] active:bg-[#6b4bfb] transition-all duration-150 shadow-[0_0_32px_rgba(124,92,252,0.28)] hover:shadow-[0_0_42px_rgba(124,92,252,0.38)]"
+            aria-label="Continue with Google"
+          >
+            Continue with Google
+          </button>
+
+          <button
+            onClick={handleGuestLogin}
+            disabled={guestLoading}
+            className="w-full py-3 px-6 rounded-xl font-medium text-sm border border-[rgba(235,235,245,0.12)] text-[rgba(235,235,245,0.5)] hover:text-[rgba(235,235,245,0.7)] hover:border-[rgba(235,235,245,0.22)] transition-all duration-150 disabled:opacity-40 disabled:cursor-not-allowed"
+            aria-label="Try as Guest"
+          >
+            {guestLoading ? 'Signing in…' : 'Try as Guest'}
+          </button>
+
+          {error && (
+            <p className="text-center text-xs text-red-400">{error}</p>
+          )}
+
+          <p className="text-center text-[10px] text-[rgba(235,235,245,0.22)] mt-1">
+            Guest account includes sample transactions to explore all features
+          </p>
+        </div>
       </div>
     </div>
   )

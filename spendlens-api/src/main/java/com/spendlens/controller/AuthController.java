@@ -3,9 +3,11 @@ package com.spendlens.controller;
 import com.spendlens.domain.User;
 import com.spendlens.dto.response.ApiResponse;
 import com.spendlens.dto.response.UserResponse;
+import com.spendlens.exception.ResourceNotFoundException;
 import com.spendlens.repository.UserRepository;
 import com.spendlens.security.CookieUtils;
 import com.spendlens.security.JwtService;
+import com.spendlens.service.GuestDataSeeder;
 import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
@@ -73,6 +75,20 @@ public class AuthController {
         cookieUtils.addRefreshTokenCookie(response, newRefresh);
 
         return ResponseEntity.ok(ApiResponse.ok(toResponse(userOpt.get())));
+    }
+
+    @PostMapping("/guest")
+    public ResponseEntity<ApiResponse<UserResponse>> guestLogin(HttpServletResponse response) {
+        User guest = userRepository.findByEmail(GuestDataSeeder.GUEST_EMAIL)
+                .orElseThrow(() -> new ResourceNotFoundException("Guest account not available"));
+
+        String accessToken  = jwtService.issueAccessToken(guest.getId(), guest.getEmail());
+        String refreshToken = jwtService.issueRefreshToken(guest.getId(), guest.getEmail());
+
+        cookieUtils.addAccessTokenCookie(response, accessToken);
+        cookieUtils.addRefreshTokenCookie(response, refreshToken);
+
+        return ResponseEntity.ok(ApiResponse.ok(toResponse(guest)));
     }
 
     @PostMapping("/logout")
