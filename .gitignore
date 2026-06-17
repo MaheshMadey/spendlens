@@ -1,0 +1,54 @@
+# ---- Secrets ----
+start-backend.bat
+*.env
+.env.*
+
+# ---- Maven build ----
+spendlens-api/target/
+*.class
+*.jar
+!**/src/main/**/**.jar
+*.war
+*.nar
+*.ear
+
+# ---- Node / npm ----
+spendlens-web/node_modules/
+spendlens-web/dist/
+spendlens-web/.vite/
+
+# ---- IDE ----
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+.project
+.classpath
+.settings/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Uploads / temp ----
+spendlens-api/uploads/
+uploads/
+
+# ---- Debug / scratch files ----
+spendlens-api/gpay-*.txt
+transactions.csv
+
+# ---- Test output ----
+spendlens-web/coverage/
+
+# ---- BMAD internal ----
+_bmad-output/
+_bmad/
+.agents/
+.claude/

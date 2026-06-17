@@ -1,0 +1,12 @@
+SET SPRING_PROFILES_ACTIVE=dev
+SET DATABASE_URL=jdbc:postgresql://localhost:5432/spendlens
+SET DATABASE_USERNAME=spendlens
+SET DATABASE_PASSWORD=spendlens
+SET GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
+SET GOOGLE_CLIENT_SECRET=your-google-client-secret
+SET JWT_SECRET=your-base64-encoded-jwt-secret-min-256-bits
+SET FRONTEND_URL=http://localhost:5173
+SET COOKIE_SECURE=false
+SET GEMINI_API_KEY=your-gemini-api-key
+cd /d C:\path\to\bmad\spendlens-api
+mvn spring-boot:run -Dmaven.test.skip=true

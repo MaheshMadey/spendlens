@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: spendlens-api
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+
+server:
+  port: 8081
+
+jwt:
+  access-token-expiry-seconds: 900
+  refresh-token-expiry-seconds: 604800
+
+app:
+  frontend-url: ${FRONTEND_URL:http://localhost:5173}
+  cookie-secure: ${COOKIE_SECURE:false}
